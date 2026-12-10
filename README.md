@@ -16,7 +16,7 @@
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ulrichheringer&theme=tokyo-night&hide_border=true"
+    src="https://github.pumbas.net/api/contributions/ulrichheringer?colour=7aa2f7&bgColour=1a1b27&dotColour=bb9af7&days=31"
     alt="GitHub Activity Graph"
   />
 </p>
